@@ -1,6 +1,6 @@
 Ce travail a été réalisé à partir de données fictives d'une assurance. Vous pouvez consulter le rapport pdf disponible sur ce dépôt.
 
-Pour accéder à l'application Assurance_Analytics sur Power BI, merci de visiter le lien suivant :
+Pour accéder à l'application Assurance_BI_Analytics sur Power BI, merci de visiter le lien suivant :
 https://app.powerbi.com/Redirect?action=OpenApp&appId=bb8558da-8e40-4a42-8b93-2e0ab57cbfea&ctid=ee69ea9b-9052-4e3f-9b7e-85b6dc49f9d3&experience=power-bi
 
 Ci-dessous, vous trouverez quelques images du rapport.
