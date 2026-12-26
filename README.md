@@ -15,4 +15,3 @@ Ci-dessous, vous trouverez quelques images du rapport.
 <img width="1003" height="564" alt="image" src="https://github.com/user-attachments/assets/522d1f52-f982-4cb6-92e0-b680728a4465" />
 <img width="323" height="425" alt="image" src="https://github.com/user-attachments/assets/46bb1c39-e5d8-4499-b790-c42de3cfbd00" />
 <img width="323" height="425" alt="image" src="https://github.com/user-attachments/assets/c7bb7341-f4db-4827-a195-b57af8ff279c" />
-<img width="323" height="425" alt="image" src="https://github.com/user-attachments/assets/c23bb1a3-c83e-43a1-87ba-ceba967b0f32" />
